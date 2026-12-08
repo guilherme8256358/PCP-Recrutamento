@@ -10,45 +10,177 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<meta name="theme-color" content="#080d09">
+
 <title>PCP | Recrutamento Oficial</title>
 
 <style>
 
 *{box-sizing:border-box}
 
-body{margin:0;background:#080b09;color:white;font-family:Arial,sans-serif}
+body{
 
-header{padding:22px;text-align:center;background:#101812;border-bottom:2px solid #19a344}
+margin:0;
 
-.logo{font-size:42px;font-weight:900;color:#20d65b;letter-spacing:5px}
+background:#080d09;
 
-nav{padding:15px;text-align:center;color:#aaa;font-size:13px}
+color:#fff;
 
-.hero{padding:75px 20px;text-align:center;background:linear-gradient(#07130be8,#080b09),radial-gradient(circle,#17632d,#080b09)}
+font-family:Arial,sans-serif;
 
-h1{font-size:35px;margin:12px 0}
+line-height:1.6;
 
-.green{color:#20d65b}
+}
 
-p{color:#aaa;line-height:1.7}
+header{
 
-.btn{display:inline-block;background:#19a344;color:white;padding:15px 25px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:15px}
+padding:28px 15px;
 
-section{padding:35px 22px;max-width:650px;margin:auto}
+text-align:center;
 
-h2{color:#20d65b}
+border-bottom:1px solid #245333;
 
-.card{background:#111a13;border:1px solid #203b28;padding:20px;border-radius:10px;margin:15px 0}
+background:#101912;
 
-label{display:block;margin:15px 0 7px;color:#ddd}
+}
 
-input,select,textarea{width:100%;padding:13px;background:#080e0a;border:1px solid #34543b;border-radius:6px;color:white}
+.logo{
 
-textarea{min-height:90px}
+font-size:65px;
 
-button{width:100%;padding:15px;background:#19a344;color:white;border:0;border-radius:7px;font-size:16px;font-weight:bold;margin-top:20px}
+font-weight:900;
 
-footer{text-align:center;padding:30px;color:#777;border-top:1px solid #203b28}
+letter-spacing:10px;
+
+color:#25d366;
+
+}
+
+.brand{font-weight:bold;font-size:13px}
+
+.tag{color:#25d366;font-size:11px;letter-spacing:3px}
+
+.wrap{width:min(100% - 36px,850px);margin:auto}
+
+.hero{text-align:center;padding:75px 10px 60px}
+
+.eyebrow{color:#25d366;font-weight:bold;letter-spacing:3px}
+
+h1{font-size:clamp(35px,8vw,58px);line-height:1.1}
+
+h1 span,h2 span{color:#25d366}
+
+.intro{color:#aab7ad}
+
+.button{
+
+display:inline-block;
+
+margin-top:22px;
+
+padding:15px 25px;
+
+background:#25d366;
+
+color:#061109;
+
+text-decoration:none;
+
+font-weight:900;
+
+border-radius:8px;
+
+}
+
+.section{padding:30px 0 60px}
+
+.section-heading{text-align:center;margin-bottom:25px}
+
+h2{font-size:26px}
+
+.subheading{color:#aab7ad}
+
+.requirements{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:12px;
+
+}
+
+.requirement{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+padding:17px;
+
+background:#142219;
+
+border:1px solid #245333;
+
+border-radius:10px;
+
+font-size:14px;
+
+font-weight:bold;
+
+}
+
+.check{
+
+color:#25d366;
+
+font-size:22px;
+
+}
+
+.cta{
+
+text-align:center;
+
+padding:35px 20px;
+
+margin-bottom:60px;
+
+background:#142219;
+
+border:1px solid #245333;
+
+border-radius:14px;
+
+}
+
+.cta p{color:#aab7ad}
+
+footer{
+
+text-align:center;
+
+padding:25px;
+
+border-top:1px solid #245333;
+
+color:#78857b;
+
+font-size:12px;
+
+}
+
+footer strong{color:#25d366}
+
+@media(max-width:560px){
+
+.requirements{grid-template-columns:1fr}
+
+.hero{padding-top:55px}
+
+}
 
 </style>
 
@@ -60,135 +192,95 @@ footer{text-align:center;padding:30px;color:#777;border-top:1px solid #203b28}
 
 <div class="logo">PCP</div>
 
-<div>PRIMEIRO COMANDO DO PARANÁ</div>
+<div class="brand">PRIMEIRO COMANDO DO PARANÁ</div>
+
+<div class="tag">RECRUTAMENTO OFICIAL</div>
 
 </header>
 
-<nav>RECRUTAMENTO OFICIAL • ROLEPLAY</nav>
+<main>
 
-<div class="hero">
+<section class="hero wrap">
 
-<p class="green">PROCESSO SELETIVO ABERTO</p>
+<div class="eyebrow">PROCESSO SELETIVO</div>
 
-<h1>FAÇA PARTE DA <span class="green">PCP</span></h1>
+<h1>FAÇA PARTE DA <span>PCP</span></h1>
 
-<p>Mostre seu potencial. Conheça nossa organização e participe do processo seletivo.</p>
+<p class="intro">
 
-<a class="btn" href="#inscricao">QUERO ME INSCREVER</a>
+Tem o perfil? Conheça os requisitos e entre no nosso Discord para participar do recrutamento.
+
+</p>
+
+<a class="button" href="https://discord.gg/TD2UnUR5y" target="_blank">
+
+ENTRAR NO DISCORD ↗
+
+</a>
+
+</section>
+
+<section class="section wrap">
+
+<div class="section-heading">
+
+<div class="eyebrow">ANTES DE SE INSCREVER</div>
+
+<h2>NOSSOS <span>REQUISITOS</span></h2>
+
+<p class="subheading">Confira o que esperamos de cada candidato.</p>
 
 </div>
 
-<section>
+<div class="requirements">
 
-<h2>Sobre a PCP</h2>
+<div class="requirement"><span class="check">✓</span>Ter 13 anos ou mais.</div>
 
-<div class="card">
+<div class="requirement"><span class="check">✓</span>Ter respeito pelos integrantes.</div>
 
-<p>Bem-vindo ao recrutamento oficial do Primeiro Comando do Paraná. Este é o espaço para conhecer nossa comunidade de Roleplay e demonstrar interesse em participar.</p>
+<div class="requirement"><span class="check">✓</span>Saber trabalhar em equipe.</div>
 
-</div>
+<div class="requirement"><span class="check">✓</span>Ter boa comunicação.</div>
 
-<h2>Requisitos</h2>
+<div class="requirement"><span class="check">✓</span>Respeitar a hierarquia.</div>
 
-<div class="card">
+<div class="requirement"><span class="check">✓</span>Ter responsabilidade e compromisso.</div>
 
-<p>✓ Respeitar as regras do servidor.</p>
+<div class="requirement"><span class="check">✓</span>Conhecer as regras de RP.</div>
 
-<p>✓ Ter boa comunicação.</p>
-
-<p>✓ Saber trabalhar em equipe.</p>
-
-<p>✓ Ter compromisso com o Roleplay.</p>
-
-<p>✓ Respeitar a hierarquia.</p>
+<div class="requirement"><span class="check">✓</span>Ser ativo na comunidade.</div>
 
 </div>
 
 </section>
 
-<section id="inscricao">
+<section class="cta wrap">
 
-<h2>Formulário de recrutamento</h2>
+<h2>TEM O <span>PERFIL?</span></h2>
 
-<div class="card">
+<p>
 
-<form id="form">
+Acesse nosso Discord. O formulário e as orientações do recrutamento estarão disponíveis por lá.
 
-<label>Nome:</label>
+</p>
 
-<input id="nome" required placeholder="Seu nome">
+<a class="button" href="https://discord.gg/TD2UnUR5y" target="_blank">
 
-<label>Idade:</label>
+FAZER PARTE DA PCP ↗
 
-<input id="idade" type="number" required min="1" placeholder="Sua idade">
-
-<label>Nick no jogo:</label>
-
-<input id="nick" required placeholder="Seu nick">
-
-<label>Discord:</label>
-
-<input id="discord" required placeholder="Seu usuário do Discord">
-
-<label>Por que deseja entrar na PCP?</label>
-
-<textarea id="motivo" required placeholder="Escreva sua resposta"></textarea>
-
-<button type="submit">ENVIAR INSCRIÇÃO</button>
-
-</form>
-
-</div>
+</a>
 
 </section>
 
-<section style="text-align:center">
-
-<h2>Entre no nosso Discord</h2>
-
-<p>Participe da comunidade e acompanhe o recrutamento.</p>
-
-<a class="btn" href="https://discord.gg/TD2UnUR5y" target="_blank">ENTRAR NO DISCORD</a>
-
-</section>
+</main>
 
 <footer>
 
-PCP • PRIMEIRO COMANDO DO PARANÁ<br>
+<strong>PCP</strong> · PRIMEIRO COMANDO DO PARANÁ<br>
 
-RECRUTAMENTO OFICIAL
+RECRUTAMENTO OFICIAL · ROLEPLAY
 
 </footer>
-
-<script>
-
-document.getElementById("form").addEventListener("submit",function(e){
-
-e.preventDefault();
-
-const dados={
-
-nome:document.getElementById("nome").value,
-
-idade:document.getElementById("idade").value,
-
-nick:document.getElementById("nick").value,
-
-discord:document.getElementById("discord").value,
-
-motivo:document.getElementById("motivo").value
-
-};
-
-const texto="NOVA INSCRIÇÃO PCP\n"+Object.entries(dados).map(([k,v])=>k.toUpperCase()+": "+v).join("\n");
-
-const url="https://discord.com/channels/@me";
-
-alert("Inscrição preenchida! Entre no Discord e envie seus dados à administração:\n\n"+texto);
-
-});
-
-</script>
 
 </body>
 
